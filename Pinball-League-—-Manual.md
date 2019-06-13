@@ -1,0 +1,1 @@
+This is the manual for the Pinball League website tool.
